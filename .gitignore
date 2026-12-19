@@ -1,0 +1,28 @@
+# Terraform: plugins and cache (terraform init recreates them)
+.terraform/
+
+# Terraform state
+*.tfstate
+*.tfstate.*
+.terraform.tfstate.lock.info
+
+# Saved plan files
+tfplan
+*.tfplan
+
+# Variable values (can hold secrets)
+*.tfvars
+
+# Terraform crash logs (the logs/*.log files you want to commit are NOT ignored)
+crash.log
+crash.*.log
+
+# GCP service-account keys, in case one ever lands in the repo
+*-sa.json
+*credentials*.json
+
+# macOS
+.DS_Store
+
+# Local env files (useful for later homeworks)
+.env

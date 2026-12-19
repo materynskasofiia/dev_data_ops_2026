@@ -1,0 +1,17 @@
+google_bigquery_dataset.homework: Creating...
+google_storage_bucket.data: Creating...
+google_compute_instance.vm: Creating...
+google_bigquery_dataset.homework: Creation complete after 1s [id=projects/dev-data-ops-518221/datasets/homework_dataset]
+google_storage_bucket.data: Creation complete after 3s [id=dev-data-ops-518221-data]
+google_compute_instance.vm: Still creating... [00m10s elapsed]
+google_compute_instance.vm: Still creating... [00m20s elapsed]
+google_compute_instance.vm: Creation complete after 23s [id=projects/dev-data-ops-518221/zones/us-central1-a/instances/test-vm]
+Releasing state lock. This may take a few moments...
+
+Apply complete! Resources: 3 added, 0 changed, 0 destroyed.
+
+Outputs:
+
+bucket_name = "dev-data-ops-518221-data"
+dataset_id = "homework_dataset"
+vm_name = "test-vm"
